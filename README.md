@@ -4,6 +4,11 @@ StockVision AI is an **AI-powered stock market analysis dashboard** built with *
 It provides insights into **sentiments, trends, investors, and analyst ratings** to help users make informed decisions.
 
 ---
+📖 Overview
+
+StockVision AI is an AI-powered stock market analysis dashboard built using Streamlit, Hugging Face FinBERT, and Machine Learning models.
+
+The application helps investors analyze market sentiment, predict stock trends, explore institutional holdings, and review analyst ratings to support informed investment decisions.
 
 ## 🚀 Features
 
@@ -63,6 +68,16 @@ streamlit run app.py
 
 Then open your browser at http://localhost:8501 🎉
 
+🚀 Future Improvements
+🔹 LSTM-based stock price prediction
+🔹 Portfolio optimization
+🔹 Real-time market alerts
+🔹 AI-powered chatbot for investment guidance
+🔹 Interactive financial dashboards
+
 👨‍💻 Author
 
 Abhishek HC
+💼 AI & Machine Learning Enthusiast
+📧 abhishekchandregowda777@gmail.com
+🔗 LinkedIn: www.linkedin.com/in/abhishek-hc
