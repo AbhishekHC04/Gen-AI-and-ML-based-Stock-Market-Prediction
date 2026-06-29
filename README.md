@@ -52,8 +52,8 @@ It provides insights into **sentiments, trends, investors, and analyst ratings**
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/ADI14M/StockVision-AI.git
-   cd StockVision-AI
+   git clone https://github.com/AbhishekHC04/Gen-AI-and-ML-based-Stock-Market-Prediction.git
+   cd Gen-AI-and-ML-based-Stock-Market-Prediction
 pip install -r requirements.txt
 
 ▶️ Running the App
