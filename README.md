@@ -128,6 +128,8 @@ http://localhost:8501
 
 1. **Data Collection:** Retrieves stock market information and financial news from external data sources.
 2. **Sentiment Analysis:**
+
+
 ## 🖥️ Conceptual UI Preview
 
 ### Market Intelligence Dashboard
