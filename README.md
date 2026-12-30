@@ -1,83 +1,130 @@
-# 📈 StockVision AI - Market Intelligence Dashboard
+# 📈 StockVision AI – Market Intelligence Dashboard
 
-StockVision AI is an **AI-powered stock market analysis dashboard** built with **Streamlit, HuggingFace FinBERT, and ML models**.  
-It provides insights into **sentiments, trends, investors, and analyst ratings** to help users make informed decisions.
+**An AI-powered stock market intelligence platform combining financial news sentiment analysis, machine learning-based price analysis, and market research tools.**
 
----
-📖 Overview
-
-StockVision AI is an AI-powered stock market analysis dashboard built using Streamlit, Hugging Face FinBERT, and Machine Learning models.
-
-The application helps investors analyze market sentiment, predict stock trends, explore institutional holdings, and review analyst ratings to support informed investment decisions.
-
-## 🚀 Features
-
-- 🐦 **Twitter Sentiment Analysis**  
-  Analyze market mood based on tweets about a stock or market event.  
-
-- 💹 **Stock Sentiment Analysis (FinBERT + Yahoo Finance)**  
-  Uses **ProsusAI/FinBERT** to classify recent financial news articles into Positive, Negative, or Neutral sentiment.  
-
-- 📊 **Stock Trend Prediction**  
-  Predicts future stock trends for user-provided tickers using ML models.  
-
-- 🏦 **Institutional & Major Investors**  
-  Displays information about institutional holdings and key investors.  
-
-- 📑 **Analyst Ratings & Price Targets**  
-  View analyst predictions, buy/hold/sell ratings, and future price targets.  
+StockVision AI is an interactive Streamlit dashboard designed to help users explore stock market information through sentiment analysis, historical price trends, institutional holdings, analyst ratings, and IPO-related insights.
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Key Features
 
-- [Streamlit](https://streamlit.io/) – Interactive dashboard  
-- [HuggingFace Transformers](https://huggingface.co/) – FinBERT sentiment analysis  
-- [Feedparser](https://pythonhosted.org/feedparser/) – Yahoo Finance RSS feeds  
-- [Pandas, Matplotlib] – Data visualization  
-- [Scikit-learn / ML models] – Stock trend prediction  
+### 💹 Financial News Sentiment Analysis
+- Uses Hugging Face's `ProsusAI/FinBERT` model.
+- Analyzes financial news retrieved from Yahoo Finance RSS feeds.
+- Classifies news sentiment as Positive, Negative, or Neutral.
+- Displays article-level sentiment scores and summaries.
+
+### 📊 Stock Trend Analysis and Prediction
+- Retrieves historical stock market data using Yahoo Finance.
+- Visualizes historical closing prices.
+- Calculates 100-day and 200-day moving averages.
+- Uses a pre-trained TensorFlow/Keras model to compare predicted and actual prices.
+
+### 🐦 Twitter Sentiment Analysis
+- Analyzes sentiment from stock-related Twitter content through the project's sentiment module.
+
+### 🏦 Institutional and Major Investor Information
+- Displays institutional holdings and information about major investors.
+
+### 📑 Analyst Ratings and Price Targets
+- Presents analyst recommendations, ratings, and price target information.
+
+### 🏛️ IPO Market Intelligence
+- Includes an IPO dashboard and grey market premium data retrieval module.
+
+---
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Dashboard | Streamlit |
+| NLP / Sentiment Analysis | Hugging Face Transformers, FinBERT |
+| Machine Learning | Scikit-learn |
+| Deep Learning | TensorFlow / Keras |
+| Financial Data | Yahoo Finance, yfinance, RSS feeds |
+| Data Processing | Pandas, NumPy |
+| Visualization | Matplotlib |
+| RSS Processing | Feedparser |
 
 ---
 
 ## 📂 Project Structure
 
-📦 StockVision-AI
-├── app.py # Main dashboard (Streamlit)
+```text
+Gen-AI-and-ML-based-Stock-Market-Prediction/
+│
+├── .streamlit/
+├── app.py
+├── dashboard_home.py
+├── ai_assistant.py
+├── ai_insights.py
 ├── twitter_sentiment_analysis.py
 ├── stock_sentiment_analysis.py
 ├── stock_trend_prediction.py
 ├── investors_info.py
 ├── analyst_ratings.py
-├── requirements.txt # Dependencies
-└── README.md # Project documentation
+├── ipo_dashboard.py
+├── scrape_gmp.py
+├── verify_setup.py
+├── requirements.txt
+└── README.md
+```
 
 ---
 
-## ⚡ Installation
+## ⚙️ Installation and Setup
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/AbhishekHC04/Gen-AI-and-ML-based-Stock-Market-Prediction.git
-   cd Gen-AI-and-ML-based-Stock-Market-Prediction
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/AbhishekHC04/Gen-AI-and-ML-based-Stock-Market-Prediction.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Gen-AI-and-ML-based-Stock-Market-Prediction
+```
+
+### 3. Create and activate a virtual environment (recommended)
+
+**Windows:**
+
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+
+```bash
+python -m venv venv
+source venv/bin/activate
+```
+
+### 4. Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-▶️ Running the App
+### 5. Run the application
 
-Run the Streamlit dashboard:
+```bash
 streamlit run app.py
+```
 
-Then open your browser at http://localhost:8501 🎉
+Open the local URL displayed by Streamlit in your browser, typically:
 
-🚀 Future Improvements
-🔹 LSTM-based stock price prediction
-🔹 Portfolio optimization
-🔹 Real-time market alerts
-🔹 AI-powered chatbot for investment guidance
-🔹 Interactive financial dashboards
+```text
+http://localhost:8501
+```
 
-👨‍💻 Author
+---
 
-Abhishek HC
-💼 AI & Machine Learning Enthusiast
-📧 abhishekchandregowda777@gmail.com
-🔗 LinkedIn: www.linkedin.com/in/abhishek-hc
+## 🧠 How the System Works
+
+1. **Data Collection:** Retrieves stock market information and financial news from external data sources.
+2. **Sentiment Analysis:**
