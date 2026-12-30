@@ -133,10 +133,10 @@ http://localhost:8501
 ## 🖥️ Conceptual UI Preview
 
 ### Market Intelligence Dashboard
-![Dashboard](assets/stockvision-dashboard.png)
+![Dashboard](./assets/stockvision-dashboard.png)
 
 ### Sentiment Analysis
-![Sentiment Analysis](assets/sentiment-analysis.png)
+![Sentiment Analysis](./assets/sentiment-analysis.png)
 
 ### Stock Trend Prediction
-![Stock Trend Prediction](assets/stock-trend-prediction.png)
+![Stock Trend Prediction](./assets/stock-trend-prediction.png)
